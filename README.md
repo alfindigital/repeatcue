@@ -1,6 +1,6 @@
 ﻿# RepeatCue
 
-[Try RepeatCue](https://alfin.is-a.dev/repeatcue/?lang=en) · [Bahasa Indonesia](https://alfin.is-a.dev/repeatcue/)
+[Try RepeatCue](https://crmku.web.id/?lang=en) · [Bahasa Indonesia](https://crmku.web.id/)
 
 A private, browser-only repeat customer report. Download the fictional sample or import a UTF-8 comma, semicolon or tab separated file (5 MB, 50,000 orders, 256 columns). No account, analytics, third-party assets or backend. Download this repository and open index.html for offline use.
 
